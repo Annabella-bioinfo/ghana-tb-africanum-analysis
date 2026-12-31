@@ -15,7 +15,7 @@ calculate GC content, check data quality, and quantify inter-strain genetic
 differences.
 
 ## Data Source
-- 4 partial gene sequences from NCBI GenBank (accessions FJ617583-FJ617586)
+- 4 partial gene sequences from NCBI GenBank (accessions FJ617583-FJ617586): 3 rpoB and 1 hsp65
 - Organism: *Mycobacterium tuberculosis* variant africanum
 - Source: Human sputum samples, Ghana
 - Reference: Goncalves Vasconcellos et al., distinct genotypic profiles of 
@@ -43,13 +43,10 @@ The notebook covers:
   for analysis
 - Two SNP positions identified at positions 166 and 280 across the three 
   rpoB strains
+- One SNP identified in the hsp65 sequence (FJ617583) at position 396 (G to C), found by BLAST
 - FJ617585 and FJ617584 are the most divergent pair (2 SNPs apart), while 
   FJ617586 sits between them with 1 SNP difference from each
-- This pattern suggests at least two distinct rpoB lineages of *M. africanum* 
-  are circulating in Ghana, one matching the global majority sequence and 
-  one carrying local variants. If either SNP falls within the rifampicin 
-  resistance-determining region (RRDR), it could have direct implications 
-  for TB treatment outcomes in Ghana
+- Among these three rpoB sequences there are different variants: one matches global sequences exactly and the others carry one or both SNPs. Three short partial sequences from one study cannot show how these variants are distributed in Ghana. The SNP positions are positions within the partial sequences, so they have not yet been mapped to rpoB codons to check whether they fall in the rifampicin resistance-determining region (codons 426 to 452). This is the next step.
 
 ## How to Run
 1. Clone this repository
